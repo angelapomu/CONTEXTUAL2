@@ -1,0 +1,57 @@
+/* 浮动翻译框样式 */
+.word-translator-popup {
+  position: absolute;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 10000;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+  max-width: 300px;
+  min-width: 200px;
+  display: none;
+}
+
+.word-translator-popup.show {
+  display: block;
+}
+
+.translator-content {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.translator-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.add-button {
+  background: #4285f4;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.add-button:hover {
+  background: #3367d6;
+}
+
+.add-button:active {
+  background: #2851a3;
+}
+
+/* 高亮选中文本样式 */
+.word-translator-highlight {
+  background-color: #ffeb3b;
+  padding: 1px 2px;
+  border-radius: 2px;
+}
